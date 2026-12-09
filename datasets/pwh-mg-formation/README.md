@@ -9,8 +9,7 @@ Authors: Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim
 | `33bus_15node/` | Modified IEEE 33-bus PDS coupled with the 15-node WDS |
 | `123bus_30node/` | Modified IEEE 123-bus PDS coupled with two 15-node WDSs |
 
-- `Input_Data.pdf`: every table of both systems (buses, lines, units, water network, hourly profiles, fault scenarios).
-- `scenarios.csv`: fault scenarios (faulted line ids, fault start hour t_s, repair hour t_e).
+- `Input_Data.pdf`: every table of both systems (buses, lines, units, water network, hourly profiles).
 - High RES penetration uses the RES capacities as listed; low RES penetration (33-bus system only) multiplies `max_res_pmw` and `max_res_qmvar` by 0.2064.
 - The hourly profiles and prices are the same for both systems; the time step is 1 h over 24 h.
 - Base networks: IEEE 33-bus distribution feeder (Baran and Wu, IEEE Trans. Power Delivery, 1989), IEEE 123-node test feeder, and the 15-node water distribution system with a desalination plant of the U-Smart data sets (https://usmart.ece.utah.edu/datasets/).
@@ -38,3 +37,7 @@ Authors: Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim
 | `renewable_profiles.csv` | t; profile_1 ... profile_7 (available RES power, share of capacity) |
 | `water_demand_profiles.csv` | t; wd_res, wd_com, wd_ind, wd_flat (multipliers of the peak water demand) |
 | `prices.csv` | t; buy_price, sell_price ($/MWh) |
+
+## How to cite
+
+Please refer to this paper and cite the relevant resources accordingly.

@@ -1,8 +1,0 @@
-system,res_penetration,faulted_lines,fault_start_h,repair_h
-33bus_15node,high,1,10,15
-33bus_15node,high,5;19,10,15
-33bus_15node,high,18;22;25,10,15
-33bus_15node,low,1,17,22
-33bus_15node,low,5;19,17,22
-33bus_15node,low,18;22;25,17,22
-123bus_30node,high,3;67,5,10
