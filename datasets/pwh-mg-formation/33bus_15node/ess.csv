@@ -1,0 +1,5 @@
+id,bus_id,max_ess_emwh,max_ess_pmw,eff_ess,soc_ess_init,soc_min,soc_ess_max,soc_ess_reserve,max_ess_qmvar,grid_forming
+1,8,1,0.5,0.95,0.5,0.1,0.9,0.2,0.3098,1
+2,15,1,0.5,0.95,0.5,0.1,0.9,0.2,0.3098,1
+3,19,1,0.5,0.95,0.5,0.1,0.9,0.2,0.3098,1
+4,23,1,0.5,0.95,0.5,0.1,0.9,0.2,0.3098,1

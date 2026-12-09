@@ -1,0 +1,2 @@
+id,bus_id,base_smva,vn_kv,max_pmw,max_qmvar,v_min_pu,v_max_pu,v_ref_pu
+1,116,10,4.16,3.783,3.783,0.95,1.05,1.0

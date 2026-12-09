@@ -1,0 +1,9 @@
+id,node_id,max_demand_m3h,critical_fraction,profile,label
+1,4,35.964,0.2,wd_res,residential
+2,11,81.468,0.2,wd_com,commercial
+3,15,103.84,0.2,wd_ind,industrial
+4,4,10.0,1.0,wd_flat,critical facility
+5,104,35.964,0.2,wd_res,residential
+6,111,81.468,0.2,wd_com,commercial
+7,115,103.84,0.2,wd_ind,industrial
+8,104,10.0,1.0,wd_flat,critical facility

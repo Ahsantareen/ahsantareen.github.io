@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Input data set | Power-water-hydrogen MG formation</title>
+<style>
+  :root{--bg:#0d1117;--bg-alt:#161b22;--border:#30363d;--text:#c9d1d9;--muted:#8b949e;--accent:#58a6ff;--accent-2:#3fb950;
+        --mono:"SF Mono","Fira Code",Consolas,"Courier New",monospace;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  main{max-width:960px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+  .tag{font-family:var(--mono);color:var(--accent-2);font-size:.9rem}
+  h1{font-size:1.7rem;margin:.3rem 0 .6rem;color:#e6edf3}
+  h2{font-size:1.15rem;margin:2.2rem 0 .8rem;color:#e6edf3;border-bottom:1px solid var(--border);padding-bottom:.3rem}
+  p{margin:.5rem 0} .muted{color:var(--muted)}
+  .paper{background:var(--bg-alt);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;margin:1rem 0}
+  .btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}
+  .btn{font-family:var(--mono);font-size:.9rem;border:1px solid var(--border);background:var(--bg-alt);border-radius:6px;padding:.55rem 1rem}
+  .btn:hover{border-color:var(--accent);text-decoration:none}
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  th,td{border-bottom:1px solid var(--border);padding:.45rem .6rem;text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+  code{font-family:var(--mono);font-size:.85rem;color:var(--text)}
+  ul{margin:.4rem 0 .4rem 1.3rem}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">// data set</div>
+<h1>Input data set: power&ndash;water&ndash;hydrogen microgrid formation</h1>
+<div class="paper">
+  <div class="muted">Input data of the test systems used in</div>
+  <div><strong>Resilient Operation of Coupled Power&ndash;Water&ndash;Hydrogen Systems through Microgrid Formation Considering Critical Multi-Energy Demands</strong></div>
+  <div>Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim <span class="muted">(under review)</span></div>
+</div>
+<p>The data set contains every bus, line, distributed energy resource, hydrogen-based energy unit, water node, pipe, pump,
+tank, reservoir, desalination unit and hourly profile of both test systems, together with the fault scenarios of the case studies.</p>
+<div class="btns">
+  <a class="btn" href="Input_Data.pdf">&darr; Input_Data.pdf (all tables)</a>
+  <a class="btn" href="PWH_MG_Dataset.zip">&darr; PWH_MG_Dataset.zip (PDF + all CSV files)</a>
+  <a class="btn" href="scenarios.csv">scenarios.csv</a>
+  <a class="btn" href="README.md">README.md (columns and units)</a>
+</div>
+<h2>Test systems</h2>
+<ul>
+  <li><code>33bus_15node</code>: Modified IEEE 33-bus PDS + 15-node WDS</li>
+  <li><code>123bus_30node</code>: Modified IEEE 123-bus PDS + two 15-node WDSs</li>
+</ul>
+<p class="muted">High RES penetration uses the RES capacities as listed; low RES penetration (33-bus system only) multiplies all RES capacities by 0.2064.
+The hourly profiles and prices are the same for both systems (1-h steps over 24 h). The sources of the data are given in Section 5.1 of the paper.</p>
+<h2>CSV files</h2>
+<table>
+<tr><th>File</th><th>Content</th><th>33-bus</th><th>123-bus</th></tr>
+<tr><td><code>bus.csv</code></td><td>Buses: nominal voltage, type</td><td><a href="33bus_15node/bus.csv">csv</a></td><td><a href="123bus_30node/bus.csv">csv</a></td></tr>
+<tr><td><code>line.csv</code></td><td>Lines: R, X (Ω), capacity (MVA), sectionalizing switches</td><td><a href="33bus_15node/line.csv">csv</a></td><td><a href="123bus_30node/line.csv">csv</a></td></tr>
+<tr><td><code>demand.csv</code></td><td>Power demands per bus: peak P, Q, critical share</td><td><a href="33bus_15node/demand.csv">csv</a></td><td><a href="123bus_30node/demand.csv">csv</a></td></tr>
+<tr><td><code>grid.csv</code></td><td>Substation: base power, voltage limits, import limits</td><td><a href="33bus_15node/grid.csv">csv</a></td><td><a href="123bus_30node/grid.csv">csv</a></td></tr>
+<tr><td><code>dg.csv</code></td><td>Distributed generators</td><td><a href="33bus_15node/dg.csv">csv</a></td><td><a href="123bus_30node/dg.csv">csv</a></td></tr>
+<tr><td><code>ess.csv</code></td><td>Energy storage systems</td><td><a href="33bus_15node/ess.csv">csv</a></td><td><a href="123bus_30node/ess.csv">csv</a></td></tr>
+<tr><td><code>res.csv</code></td><td>Renewable units (high RES capacities)</td><td><a href="33bus_15node/res.csv">csv</a></td><td><a href="123bus_30node/res.csv">csv</a></td></tr>
+<tr><td><code>heus.csv</code></td><td>Hydrogen-based energy units (EL, HSS, FC)</td><td><a href="33bus_15node/heus.csv">csv</a></td><td><a href="123bus_30node/heus.csv">csv</a></td></tr>
+<tr><td><code>desal.csv</code></td><td>Desalination units</td><td><a href="33bus_15node/desal.csv">csv</a></td><td><a href="123bus_30node/desal.csv">csv</a></td></tr>
+<tr><td><code>water_nodes.csv</code></td><td>Water nodes: elevation, minimum pressure head</td><td><a href="33bus_15node/water_nodes.csv">csv</a></td><td><a href="123bus_30node/water_nodes.csv">csv</a></td></tr>
+<tr><td><code>water_arcs.csv</code></td><td>Pipes, pump arcs and desalination pipes</td><td><a href="33bus_15node/water_arcs.csv">csv</a></td><td><a href="123bus_30node/water_arcs.csv">csv</a></td></tr>
+<tr><td><code>water_pumps.csv</code></td><td>Variable-speed pumps: curve coefficients, bus</td><td><a href="33bus_15node/water_pumps.csv">csv</a></td><td><a href="123bus_30node/water_pumps.csv">csv</a></td></tr>
+<tr><td><code>water_tanks.csv</code></td><td>Water tanks</td><td><a href="33bus_15node/water_tanks.csv">csv</a></td><td><a href="123bus_30node/water_tanks.csv">csv</a></td></tr>
+<tr><td><code>water_reservoirs.csv</code></td><td>Freshwater reservoirs</td><td><a href="33bus_15node/water_reservoirs.csv">csv</a></td><td><a href="123bus_30node/water_reservoirs.csv">csv</a></td></tr>
+<tr><td><code>water_demand.csv</code></td><td>Water demands: peak, critical share</td><td><a href="33bus_15node/water_demand.csv">csv</a></td><td><a href="123bus_30node/water_demand.csv">csv</a></td></tr>
+<tr><td><code>electric_demand_profiles.csv</code></td><td>Hourly power demand multiplier</td><td><a href="33bus_15node/electric_demand_profiles.csv">csv</a></td><td><a href="123bus_30node/electric_demand_profiles.csv">csv</a></td></tr>
+<tr><td><code>renewable_profiles.csv</code></td><td>Hourly RES availability profiles</td><td><a href="33bus_15node/renewable_profiles.csv">csv</a></td><td><a href="123bus_30node/renewable_profiles.csv">csv</a></td></tr>
+<tr><td><code>water_demand_profiles.csv</code></td><td>Hourly water demand multipliers</td><td><a href="33bus_15node/water_demand_profiles.csv">csv</a></td><td><a href="123bus_30node/water_demand_profiles.csv">csv</a></td></tr>
+<tr><td><code>prices.csv</code></td><td>Hourly electricity buy/sell prices</td><td><a href="33bus_15node/prices.csv">csv</a></td><td><a href="123bus_30node/prices.csv">csv</a></td></tr>
+</table>
+<h2>How to cite</h2>
+<p>Please cite the paper above when you use this data set.</p>
+</main>
+</body>
+</html>

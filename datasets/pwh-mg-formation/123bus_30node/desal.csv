@@ -1,0 +1,3 @@
+id,bus_id,outlet_node,max_des_mw,eff_des_m3_per_mwh,outlet_head_m,pf
+1,117,3,0.5,329.5,30.0,0.85
+2,114,103,0.5,329.5,30.0,0.85
