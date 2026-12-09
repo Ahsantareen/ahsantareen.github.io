@@ -16,7 +16,6 @@
   h1{font-size:1.7rem;margin:.3rem 0 .6rem;color:#e6edf3}
   h2{font-size:1.15rem;margin:2.2rem 0 .8rem;color:#e6edf3;border-bottom:1px solid var(--border);padding-bottom:.3rem}
   p{margin:.5rem 0} .muted{color:var(--muted)}
-  .paper{background:var(--bg-alt);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;margin:1rem 0}
   .btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}
   .btn{font-family:var(--mono);font-size:.9rem;border:1px solid var(--border);background:var(--bg-alt);border-radius:6px;padding:.55rem 1rem}
   .btn:hover{border-color:var(--accent);text-decoration:none}
@@ -31,13 +30,8 @@
 <main>
 <div class="tag">// data set</div>
 <h1>Input data set: power&ndash;water&ndash;hydrogen microgrid formation</h1>
-<div class="paper">
-  <div class="muted">Input data of the test systems used in</div>
-  <div><strong>Resilient Operation of Coupled Power&ndash;Water&ndash;Hydrogen Systems through Microgrid Formation Considering Critical Multi-Energy Demands</strong></div>
-  <div>Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim <span class="muted">(under review)</span></div>
-</div>
-<p>The data set contains every bus, line, distributed energy resource, hydrogen-based energy unit, water node, pipe, pump,
-tank, reservoir, desalination unit and hourly profile of both test systems, together with the fault scenarios of the case studies.</p>
+<p>Input data of two coupled power&ndash;water&ndash;hydrogen distribution test systems (authors: Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim). The data set contains every bus, line, distributed energy resource, hydrogen-based energy unit, water node, pipe, pump,
+tank, reservoir, desalination unit and hourly profile of both test systems, together with the fault scenarios.</p>
 <div class="btns">
   <a class="btn" href="Input_Data.pdf">&darr; Input_Data.pdf (all tables)</a>
   <a class="btn" href="PWH_MG_Dataset.zip">&darr; PWH_MG_Dataset.zip (PDF + all CSV files)</a>
@@ -50,7 +44,7 @@ tank, reservoir, desalination unit and hourly profile of both test systems, toge
   <li><code>123bus_30node</code>: Modified IEEE 123-bus PDS + two 15-node WDSs</li>
 </ul>
 <p class="muted">High RES penetration uses the RES capacities as listed; low RES penetration (33-bus system only) multiplies all RES capacities by 0.2064.
-The hourly profiles and prices are the same for both systems (1-h steps over 24 h). The sources of the data are given in Section 5.1 of the paper.</p>
+The hourly profiles and prices are the same for both systems (1-h steps over 24 h). Base networks: IEEE 33-bus distribution feeder (Baran and Wu, IEEE Trans. Power Delivery, 1989), IEEE 123-node test feeder, and the 15-node water distribution system with a desalination plant of the <a href="https://usmart.ece.utah.edu/datasets/">U-Smart data sets</a>.</p>
 <h2>CSV files</h2>
 <table>
 <tr><th>File</th><th>Content</th><th>33-bus</th><th>123-bus</th></tr>
@@ -74,8 +68,6 @@ The hourly profiles and prices are the same for both systems (1-h steps over 24 
 <tr><td><code>water_demand_profiles.csv</code></td><td>Hourly water demand multipliers</td><td><a href="33bus_15node/water_demand_profiles.csv">csv</a></td><td><a href="123bus_30node/water_demand_profiles.csv">csv</a></td></tr>
 <tr><td><code>prices.csv</code></td><td>Hourly electricity buy/sell prices</td><td><a href="33bus_15node/prices.csv">csv</a></td><td><a href="123bus_30node/prices.csv">csv</a></td></tr>
 </table>
-<h2>How to cite</h2>
-<p>Please cite the paper above when you use this data set.</p>
 </main>
 </body>
 </html>

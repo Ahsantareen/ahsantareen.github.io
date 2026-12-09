@@ -1,8 +1,8 @@
 # Input data set: power-water-hydrogen microgrid formation
 
-Input data of the test systems used in the paper
+Input data of two coupled power-water-hydrogen distribution test systems.
 
-> Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim, "Resilient Operation of Coupled Power–Water–Hydrogen Systems through Microgrid Formation Considering Critical Multi-Energy Demands." (under review)
+Authors: Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim
 
 | Folder | Test system |
 |---|---|
@@ -10,10 +10,10 @@ Input data of the test systems used in the paper
 | `123bus_30node/` | Modified IEEE 123-bus PDS coupled with two 15-node WDSs |
 
 - `Input_Data.pdf`: every table of both systems (buses, lines, units, water network, hourly profiles, fault scenarios).
-- `scenarios.csv`: fault scenarios of the case studies (faulted line ids, fault start hour t_s, repair hour t_e).
+- `scenarios.csv`: fault scenarios (faulted line ids, fault start hour t_s, repair hour t_e).
 - High RES penetration uses the RES capacities as listed; low RES penetration (33-bus system only) multiplies `max_res_pmw` and `max_res_qmvar` by 0.2064.
 - The hourly profiles and prices are the same for both systems; the time step is 1 h over 24 h.
-- The sources of the data are given in Section 5.1 of the paper.
+- Base networks: IEEE 33-bus distribution feeder (Baran and Wu, IEEE Trans. Power Delivery, 1989), IEEE 123-node test feeder, and the 15-node water distribution system with a desalination plant of the U-Smart data sets (https://usmart.ece.utah.edu/datasets/).
 
 ## Files and columns (each system folder)
 
@@ -38,7 +38,3 @@ Input data of the test systems used in the paper
 | `renewable_profiles.csv` | t; profile_1 ... profile_7 (available RES power, share of capacity) |
 | `water_demand_profiles.csv` | t; wd_res, wd_com, wd_ind, wd_flat (multipliers of the peak water demand) |
 | `prices.csv` | t; buy_price, sell_price ($/MWh) |
-
-## How to cite
-
-Please cite the paper above when you use this data set.
