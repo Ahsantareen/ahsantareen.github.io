@@ -68,22 +68,20 @@
   @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
   /* ============================================================
-     HERO — replace 'YOUR_IMAGE_HERE.jpg' with your power-system
-     optimization image (or a base64 data URI to stay single-file)
+     HERO
      ============================================================ */
   header.hero{
     position:relative;
     display:flex;align-items:center;justify-content:center;text-align:center;
     background:
       linear-gradient(rgba(13,17,23,.82), rgba(13,17,23,.94)),
-      url('YOUR_IMAGE_HERE.jpg') center/cover no-repeat,
       repeating-linear-gradient(0deg, transparent, transparent 39px, #1c2430 40px),
       repeating-linear-gradient(90deg, transparent, transparent 39px, #1c2430 40px);
     border-bottom:1px solid var(--border);
   }
   .hero-inner{max-width:860px;padding:3.5rem 1.5rem}
 
-  /* -------- profile picture: replace 'YOUR_PHOTO_HERE.jpg' -------- */
+  /* -------- profile picture -------- */
   .avatar{
     width:150px;height:150px;border-radius:50%;object-fit:cover;
     border:3px solid var(--accent);box-shadow:0 0 25px rgba(88,166,255,.35);
@@ -124,6 +122,10 @@
   .card .desc{color:var(--muted);font-size:.92rem;margin-top:.3rem}
   .card .meta{font-family:var(--mono);font-size:.8rem;color:var(--accent-2);margin-top:.2rem}
   .card .plink{font-family:var(--mono);font-size:.8rem;display:inline-block;margin-top:.4rem}
+  .card .pubmeta{font-size:.85rem;color:var(--muted);margin-top:.3rem}
+  .card .pubmeta .journal{color:var(--accent);font-style:italic}
+  .card .pubmeta .if{font-family:var(--mono);font-size:.78rem;color:var(--accent-2)}
+  .card .duration{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-top:.2rem}
   .card .status{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-top:.4rem}
 
   .note{color:var(--muted);font-family:var(--mono);font-size:.95rem}
@@ -189,7 +191,6 @@
 <div class="page active" id="page-home">
   <header class="hero">
     <div class="hero-inner">
-      <!-- Replace src with your photo file or base64 data URI -->
       <img class="avatar" src="asset/image.png" alt="Muhammad Ahsan Khan">
       <div class="prompt">$ whoami</div>
       <h1>Muhammad Ahsan Khan</h1>
@@ -206,9 +207,8 @@
       </div>
 
       <div class="links">
-        <a href="www.linkedin.com/in/muhammad-ahsan-khan-88a952140">🔗 LinkedIn</a>
+        <a href="https://www.linkedin.com/in/muhammad-ahsan-khan-88a952140">🔗 LinkedIn</a>
         <a href="https://scholar.google.com/citations?user=pO__UocAAAAJ&hl=en">📄 Google Scholar</a>
-        <!-- Replace # with your lab's website URL -->
         <a href="https://hvdcmicrogrid.wixsite.com/powerlab">🏛️ Power &amp; Renewable Energy Lab</a>
         <a href="mailto:ahsan1996@inu.ac.kr">✉️ Email</a>
       </div>
@@ -292,13 +292,13 @@
   <div class="card">
     <div class="title">Optimal operation of hydrogen-based multi-energy microgrid integrating water network and transportation sector</div>
     <div class="pubmeta"><span class="journal">International Journal of Hydrogen Energy</span> · 2024 · <span class="if">(Impact factor = 9.2)</span></div>
-    <a class="plink" href="#">→ link</a>
+    <a class="plink" href="https://doi.org/10.1016/j.ijhydene.2024.11.367">→ link</a>
   </div>
 
   <div class="card">
     <div class="title">Day-ahead operation of a multi-energy microgrid community with shared hybrid energy storage and EV integration</div>
     <div class="pubmeta"><span class="journal">Journal of Energy Storage</span> · 2024 · <span class="if">(Impact factor = 10.7)</span></div>
-    <a class="plink" href="https://doi.org/10.1016/j.ijhydene.2024.11.367">→ link</a>
+    <a class="plink" href="https://doi.org/10.1016/j.est.2024.112855">→ link</a>
   </div>
 
   <div class="card">
@@ -436,7 +436,6 @@
   <div class="card">
     <div class="title">🐙 GitHub Repository</div>
     <div class="desc">Research codes: MILP optimization models, power &amp; water flow models, distributed optimization (consensus-based ADMM).</div>
-    <!-- Replace # with your GitHub repository URL -->
     <a class="plink" href="https://github.com/Ahsantareen">→ github.com</a>
   </div>
 </section>
