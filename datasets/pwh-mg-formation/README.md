@@ -39,4 +39,10 @@ Authors: Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim
 
 ## How to cite
 
-Please refer to this paper and cite the relevant resources accordingly.
+If you use this data set, please cite the paper it was developed for:
+
+> M. A. Khan, T. Rehman, and H.-M. Kim, "Resilient operation of coupled power-water-hydrogen systems through microgrid formation considering critical multi-energy demands," *Applied Energy*, under review, 2026.
+
+Please also cite the base networks listed above (IEEE 33-bus and 123-node feeders, U-Smart water data sets) where relevant.
+
+Main site: https://ahsantareen.github.io/
