@@ -24,10 +24,14 @@
   th{color:var(--muted);font-weight:600}
   code{font-family:var(--mono);font-size:.85rem;color:var(--text)}
   ul{margin:.4rem 0 .4rem 1.3rem}
+  .back{font-family:var(--mono);font-size:.9rem;display:inline-block;margin-bottom:1.2rem}
+  .cite{background:var(--bg-alt);border:1px solid var(--border);border-radius:6px;padding:.8rem 1rem;margin:.6rem 0}
+  footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);font-size:.9rem}
 </style>
 </head>
 <body>
 <main>
+<a class="back" href="/">&larr; Muhammad Ahsan Khan | ahsantareen.github.io</a>
 <div class="tag">// data set</div>
 <h1>Input data set: power&ndash;water&ndash;hydrogen microgrid formation</h1>
 <p>Input data of two coupled power&ndash;water&ndash;hydrogen distribution test systems (authors: Muhammad Ahsan Khan, Talha Rehman, Hak-Man Kim). The data set contains every bus, line, distributed energy resource, hydrogen-based energy unit, water node, pipe, pump,
@@ -67,7 +71,10 @@ The hourly profiles and prices are the same for both systems (1-h steps over 24 
 <tr><td><code>prices.csv</code></td><td>Hourly electricity buy/sell prices</td><td><a href="33bus_15node/prices.csv">csv</a></td><td><a href="123bus_30node/prices.csv">csv</a></td></tr>
 </table>
 <h2>How to cite</h2>
-<p>Please refer to this paper and cite the relevant resources accordingly.</p>
+<p>If you use this data set, please cite the paper it was developed for:</p>
+<div class="cite">M. A. Khan, T. Rehman, and H.-M. Kim, &ldquo;Resilient operation of coupled power&ndash;water&ndash;hydrogen systems through microgrid formation considering critical multi-energy demands,&rdquo; <em>Applied Energy</em>, under review, 2026.</div>
+<p class="muted">Please also cite the base networks listed above (IEEE 33-bus and 123-node feeders, U-Smart water data sets) where relevant.</p>
+<footer><a href="/">&larr; Back to the main site</a></footer>
 </main>
 </body>
 </html>
