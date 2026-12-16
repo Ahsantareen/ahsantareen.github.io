@@ -4,6 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhammad Ahsan Khan | Energy Systems Researcher</title>
+<meta name="description" content="Muhammad Ahsan Khan, PhD researcher at Incheon National University working on sector-coupled multi-energy systems: hydrogen, water and power networks, microgrid operation and decarbonization.">
+<meta name="author" content="Muhammad Ahsan Khan">
+<link rel="canonical" href="https://ahsantareen.github.io/">
+
+<!-- Social preview (LinkedIn, X, WhatsApp, Slack, ...) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muhammad Ahsan Khan">
+<meta property="og:title" content="Muhammad Ahsan Khan | Energy Systems Researcher">
+<meta property="og:description" content="PhD researcher at Incheon National University working on hydrogen-water-energy nexus, multi-energy microgrids and decarbonization.">
+<meta property="og:url" content="https://ahsantareen.github.io/">
+<meta property="og:image" content="https://ahsantareen.github.io/asset/image.png">
+<meta property="og:image:alt" content="Photo of Muhammad Ahsan Khan">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Muhammad Ahsan Khan | Energy Systems Researcher">
+<meta name="twitter:description" content="PhD researcher at Incheon National University working on hydrogen-water-energy nexus, multi-energy microgrids and decarbonization.">
+<meta name="twitter:image" content="https://ahsantareen.github.io/asset/image.png">
+
+<!-- Favicon -->
+<link rel="icon" href="asset/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="asset/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="asset/apple-touch-icon.png">
+<meta name="theme-color" content="#0d1117">
 <style>
   /* ============================================================
      THEME — dark developer style. Edit colors here.
@@ -469,6 +491,18 @@
      ============================================================ -->
 <script>
   const researchPages = ['publications','projects','skills','dataset','code'];
+  const pageTitles = {
+    publications:'Publications', projects:'Projects', skills:'Skills',
+    dataset:'Dataset', code:'Code', contact:'Contact'
+  };
+  const baseTitle = document.title;
+
+  // Each section has its own URL: #publications, #projects, ... (Home = no hash)
+  function pageFromHash(){
+    const name = decodeURIComponent(location.hash.slice(1));
+    return document.getElementById('page-' + name) ? name : 'home';
+  }
+
   function showPage(name){
     document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
     document.getElementById('page-' + name).classList.add('active');
@@ -477,11 +511,34 @@
     if (name === 'home') document.querySelector('[data-page="home"]').classList.add('active');
     else if (name === 'contact') document.querySelector('[data-page="contact"]').classList.add('active');
     else if (researchPages.includes(name)) document.getElementById('research-btn').classList.add('active');
+    document.title = pageTitles[name] ? pageTitles[name] + ' | ' + baseTitle : baseTitle;
     window.scrollTo({top:0});
   }
+
+  // Clicking a nav button adds a history entry, so Back/Forward work
+  function goTo(name){
+    if (name !== pageFromHash()){
+      const url = name === 'home' ? location.pathname + location.search : '#' + name;
+      history.pushState(null, '', url);
+    }
+    showPage(name);
+    if (document.activeElement) document.activeElement.blur(); // close dropdown
+  }
+
   document.querySelectorAll('button[data-page]').forEach(btn => {
-    btn.addEventListener('click', () => showPage(btn.dataset.page));
+    btn.addEventListener('click', () => goTo(btn.dataset.page));
   });
+
+  // Back/Forward buttons and hand-typed hashes
+  window.addEventListener('popstate', () => showPage(pageFromHash()));
+  window.addEventListener('hashchange', () => showPage(pageFromHash()));
+
+  // Placeholder "#" links shouldn't jump back to Home
+  document.querySelectorAll('a[href="#"]').forEach(a =>
+    a.addEventListener('click', e => e.preventDefault()));
+
+  // Open the section named in the URL on first load
+  showPage(pageFromHash());
 </script>
 
 </body>
